@@ -1,0 +1,13 @@
+# Bot UI
+aiogram>=3.4.0
+
+# Telegram user client
+pyrogram>=2.0.106
+tgcrypto
+
+# Database & encryption
+aiosqlite>=0.19.0
+cryptography>=42.0.0
+
+# Config
+python-dotenv>=1.0.0
